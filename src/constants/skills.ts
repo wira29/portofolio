@@ -1,0 +1,178 @@
+export interface Skill {
+  name: string;
+  description: string;
+  level: number; // 0 to 100
+  category: "Mobile" | "Fullstack" | "IoT" | "Database";
+  orbitRadius: number;
+  orbitSpeed: number;
+  initialAngle: number;
+  icon: string; // Iconify ID
+}
+
+export const SKILLS: Skill[] = [
+  // --- Inner Orbit: Mobile (Radius 120) ---
+  {
+    name: "Flutter",
+    description: "Multi-platform app development with a single codebase.",
+    level: 95,
+    category: "Mobile",
+    orbitRadius: 120,
+    orbitSpeed: 0.005,
+    initialAngle: 0,
+    icon: "logos:flutter",
+  },
+  {
+    name: "Dart",
+    description: "Optimized language for high-performance client-side apps.",
+    level: 90,
+    category: "Mobile",
+    orbitRadius: 120,
+    orbitSpeed: 0.005,
+    initialAngle: Math.PI / 2,
+    icon: "logos:dart",
+  },
+  {
+    name: "Android",
+    description: "Native mobile development for the world's most popular OS.",
+    level: 85,
+    category: "Mobile",
+    orbitRadius: 120,
+    orbitSpeed: 0.005,
+    initialAngle: Math.PI,
+    icon: "logos:android-icon",
+  },
+  {
+    name: "Kotlin",
+    description: "Modern, concise programming language for Android and more.",
+    level: 82,
+    category: "Mobile",
+    orbitRadius: 120,
+    orbitSpeed: 0.005,
+    initialAngle: (Math.PI * 3) / 2,
+    icon: "logos:kotlin-icon",
+  },
+
+  // --- Middle Orbit: Fullstack (Radius 210) ---
+  {
+    name: "Laravel",
+    description: "Elegant PHP web framework for building robust backends.",
+    level: 92,
+    category: "Fullstack",
+    orbitRadius: 210,
+    orbitSpeed: 0.003,
+    initialAngle: 0,
+    icon: "logos:laravel",
+  },
+  {
+    name: "Next.js",
+    description: "React framework for production-grade web applications.",
+    level: 88,
+    category: "Fullstack",
+    orbitRadius: 210,
+    orbitSpeed: 0.003,
+    initialAngle: (Math.PI * 2) / 7,
+    icon: "logos:nextjs-icon",
+  },
+  {
+    name: "TypeScript",
+    description: "Strongly typed JavaScript for better developer experience.",
+    level: 85,
+    category: "Fullstack",
+    orbitRadius: 210,
+    orbitSpeed: 0.003,
+    initialAngle: (Math.PI * 4) / 7,
+    icon: "logos:typescript-icon",
+  },
+  {
+    name: "JavaScript",
+    description: "The versatile language that powers the modern web.",
+    level: 90,
+    category: "Fullstack",
+    orbitRadius: 210,
+    orbitSpeed: 0.003,
+    initialAngle: (Math.PI * 6) / 7,
+    icon: "logos:javascript",
+  },
+  {
+    name: "Python",
+    description: "Powerful language for backend, AI, and automation.",
+    level: 80,
+    category: "Fullstack",
+    orbitRadius: 210,
+    orbitSpeed: 0.003,
+    initialAngle: (Math.PI * 8) / 7,
+    icon: "logos:python",
+  },
+  {
+    name: "CodeIgniter",
+    description: "Lightweight and powerful PHP framework for rapid dev.",
+    level: 85,
+    category: "Fullstack",
+    orbitRadius: 210,
+    orbitSpeed: 0.003,
+    initialAngle: (Math.PI * 10) / 7,
+    icon: "logos:codeigniter-icon",
+  },
+  {
+    name: "Java",
+    description: "Robust, object-oriented language for enterprise systems.",
+    level: 75,
+    category: "Fullstack",
+    orbitRadius: 210,
+    orbitSpeed: 0.003,
+    initialAngle: (Math.PI * 12) / 7,
+    icon: "logos:java",
+  },
+
+  // --- Outer Orbit: Backend & Infrastructure (Radius 300) ---
+  {
+    name: "Firebase",
+    description: "Google's platform for rapid app development and hosting.",
+    level: 88,
+    category: "Database",
+    orbitRadius: 300,
+    orbitSpeed: 0.002,
+    initialAngle: 0,
+    icon: "logos:firebase",
+  },
+  {
+    name: "Docker",
+    description: "Containerization for consistent deployment environments.",
+    level: 80,
+    category: "Database",
+    orbitRadius: 300,
+    orbitSpeed: 0.002,
+    initialAngle: (Math.PI * 2) / 5,
+    icon: "logos:docker-icon",
+  },
+  {
+    name: "PostgreSQL",
+    description: "Advanced open-source relational database system.",
+    level: 85,
+    category: "Database",
+    orbitRadius: 300,
+    orbitSpeed: 0.002,
+    initialAngle: (Math.PI * 4) / 5,
+    icon: "logos:postgresql",
+  },
+  {
+    name: "MySQL",
+    description: "World's most popular open-source relational database.",
+    level: 90,
+    category: "Database",
+    orbitRadius: 300,
+    orbitSpeed: 0.002,
+    initialAngle: (Math.PI * 6) / 5,
+    icon: "logos:mysql-icon",
+  },
+  {
+    name: "IoT Systems",
+    description: "Hardware integration and real-time data monitoring.",
+    level: 85,
+    category: "IoT",
+    orbitRadius: 300,
+    orbitSpeed: 0.002,
+    initialAngle: (Math.PI * 8) / 5,
+    icon: "skill-icons:espressif",
+  },
+];
