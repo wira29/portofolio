@@ -28,8 +28,10 @@ export default function SkillNode({ skill, x, y }: SkillNodeProps) {
       <motion.div
         onHoverStart={() => setIsHovered(true)}
         onHoverEnd={() => setIsHovered(false)}
+        onClick={() => setIsHovered(!isHovered)}
         whileHover={{ scale: 1.25 }}
-        className="group relative flex h-14 w-14 cursor-pointer items-center justify-center rounded-full border border-white/10 bg-surface shadow-xl transition-all duration-300 hover:border-primary-accent/50 hover:bg-card hover:shadow-[0_0_20px_rgba(56,189,248,0.2)]"
+        whileTap={{ scale: 0.9 }}
+        className="group relative flex h-12 w-12 md:h-14 md:w-14 cursor-pointer items-center justify-center rounded-full border border-white/10 bg-surface shadow-xl transition-all duration-300 hover:border-primary-accent/50 hover:bg-card hover:shadow-[0_0_20px_rgba(56,189,248,0.2)]"
       >
         <div className="flex items-center justify-center p-3 transition-transform duration-300 group-hover:scale-110">
           <Icon 
